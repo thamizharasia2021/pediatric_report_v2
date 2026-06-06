@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EchoReport Pro — Demo Showcase</title>
+  <style>
+    :root{--teal:#0f5f6f;--indigo:#3730a3;--cyan:#0e7490;--rose:#be185d}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f4f8fa;color:#1e293b}
+    header{background:linear-gradient(135deg,#0f5f6f,#178093);color:white;padding:40px 28px;text-align:center}
+    header h1{margin:0;font-size:32px}
+    header p{margin:10px auto 0;max-width:700px;font-size:16px;opacity:.92;line-height:1.55}
+    .banner{background:#fff3cd;color:#5f4300;border-bottom:1px solid #ffe08a;padding:10px 18px;text-align:center;font-weight:bold;font-size:14px}
+    .container{max-width:1100px;margin:auto;padding:40px 20px}
+    .section-title{text-align:center;font-size:22px;font-weight:bold;color:#1e293b;margin-bottom:8px}
+    .section-sub{text-align:center;color:#666;margin-bottom:32px;font-size:15px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px}
+    .card{background:white;border-radius:16px;box-shadow:0 4px 20px rgba(0,0,0,.08);overflow:hidden;display:flex;flex-direction:column}
+    .card-header{padding:28px 22px 20px;color:white;text-align:center}
+    .card-header .icon{font-size:38px;margin-bottom:8px}
+    .card-header h2{margin:0;font-size:20px}
+    .card-header p{margin:6px 0 0;opacity:.88;font-size:13px}
+    .card-body{padding:20px;flex:1;display:flex;flex-direction:column}
+    .card-body ul{margin:0 0 14px;padding-left:18px;color:#444;font-size:13.5px;line-height:1.75}
+    .card-body ul li{margin-bottom:2px}
+    .tag{display:inline-block;font-size:11px;font-weight:bold;padding:3px 10px;border-radius:20px;background:#fff8dc;color:#7a5700;border:1px solid #ffe08a;margin-bottom:14px}
+    .btn{display:block;text-decoration:none;text-align:center;color:white;padding:12px;border-radius:9px;font-weight:bold;font-size:15px;margin-top:auto;transition:opacity .15s}
+    .btn:hover{opacity:.88}
+    .pediatric .card-header{background:linear-gradient(135deg,#0f5f6f,#178093)}
+    .pediatric .btn{background:#0f5f6f}
+    .adult .card-header{background:linear-gradient(135deg,#3730a3,#4338ca)}
+    .adult .btn{background:#3730a3}
+    .neonatal .card-header{background:linear-gradient(135deg,#0e7490,#0891b2)}
+    .neonatal .btn{background:#0e7490}
+    .fetal .card-header{background:linear-gradient(135deg,#be185d,#db2777)}
+    .fetal .btn{background:#be185d}
+    footer{text-align:center;padding:30px;color:#888;font-size:13px}
+    @media(max-width:600px){.grid{grid-template-columns:1fr;gap:18px}header h1{font-size:24px}}
+  </style>
+</head>
+<body>
+<header>
+  <h1>EchoReport Pro — Demo Showcase</h1>
+  <p>Explore live interactive demos for all four echocardiography specialties. Fill in the form on the left and watch the A4 report update in real time — no login required.</p>
+</header>
+<div class="banner">DEMO MODE — PDF download is disabled. All features are fully functional for evaluation.</div>
+
+<div class="container">
+  <div class="section-title">Choose a Specialty Demo</div>
+  <p class="section-sub">Each demo mirrors the full product layout: 430 px input panel on the left, live A4 report preview on the right.</p>
+
+  <div class="grid">
+
+    <div class="card pediatric">
+      <div class="card-header">
+        <div class="icon">&#9829;</div>
+        <h2>Pediatric Echo</h2>
+        <p>Congenital heart disease in children</p>
+      </div>
+      <div class="card-body">
+        <div class="tag">DEMO</div>
+        <ul>
+          <li>Segmental anatomy (22 fields)</li>
+          <li>Valve &amp; AV/VA connections</li>
+          <li>2D/M-Mode measurements</li>
+          <li>Doppler with status</li>
+          <li>Auto-generated impression</li>
+        </ul>
+        <a class="btn" href="../files /pediatric echo_demo.html" target="_blank">Try Pediatric Demo</a>
+      </div>
+    </div>
+
+    <div class="card adult">
+      <div class="card-header">
+        <div class="icon">&#10084;</div>
+        <h2>Adult Echo</h2>
+        <p>Acquired heart disease in adults</p>
+      </div>
+      <div class="card-body">
+        <div class="tag">DEMO</div>
+        <ul>
+          <li>LV systolic &amp; diastolic function</li>
+          <li>4-valve assessment</li>
+          <li>Chambers, aorta &amp; pericardium</li>
+          <li>2D/M-Mode &amp; Doppler tables</li>
+          <li>RWMA &amp; LVEF reporting</li>
+        </ul>
+        <a class="btn" href="../files /adult_echo_demo.html" target="_blank">Try Adult Demo</a>
+      </div>
+    </div>
+
+    <div class="card neonatal">
+      <div class="card-header">
+        <div class="icon">&#128148;</div>
+        <h2>Neonatal Echo</h2>
+        <p>Newborn &amp; NICU cardiac evaluation</p>
+      </div>
+      <div class="card-body">
+        <div class="tag">DEMO</div>
+        <ul>
+          <li>Full segmental anatomy</li>
+          <li>PDA haemodynamic assessment</li>
+          <li>2D measurements with Z-scores</li>
+          <li>Doppler with RVSP estimation</li>
+          <li>PPHN &amp; CHD reporting</li>
+        </ul>
+        <a class="btn" href="../files /neonatal_echo_demo.html" target="_blank">Try Neonatal Demo</a>
+      </div>
+    </div>
+
+    <div class="card fetal">
+      <div class="card-header">
+        <div class="icon">&#128149;</div>
+        <h2>Fetal Echo</h2>
+        <p>Antenatal cardiac screening</p>
+      </div>
+      <div class="card-body">
+        <div class="tag">DEMO</div>
+        <ul>
+          <li>7 cardiac screening views</li>
+          <li>Full segmental anatomy (20 fields)</li>
+          <li>Rhythm &amp; AV conduction</li>
+          <li>Fetal Doppler &amp; biometry</li>
+          <li>Counselling notes section</li>
+        </ul>
+        <a class="btn" href="../files /fetal_echo_demo.html" target="_blank">Try Fetal Demo</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>EchoReport Pro &mdash; Demo Showcase &nbsp;|&nbsp; For the full product with PDF download, visit the <a href="../full product/index.html" style="color:#0f5f6f">Full Product Hub</a>.</footer>
+</body>
+</html>
